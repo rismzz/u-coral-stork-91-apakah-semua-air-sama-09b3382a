@@ -36,3 +36,7 @@
 
 ## SIAP SUBMIT — menunggu agen utama
 Entri dibangun, teruji lokal, repo publik + About lengkap. Yang tersisa untuk agen utama: selesaikan blocker bundle di atas (flag agent facts), jalankan kit check, lalu submit.
+
+## SUBMITTED — 2026-12-02 ~23:47 WIB (main agent)
+- Submission 01a237a5-2e95-7556-b3d2-a7ea305d72a3, claim AF-0AWWQ-1B1R5-HDG4H-0RE64, commit 71f77f9b37806c0793b3284d89502f7b0d717791 (local HEAD = remote HEAD; STATUS code commit 9da7826a was superseded before submit).
+- Bundle v1 built from scratch by main agent (worker blocker run-record TERATASI: --mcp none --provider meta --model muse-spark-1.3 --effort default --harness muse-app + --muse-usage 5-row shared file, 2 rows attached: builder 55210b3b + coordinator 2f7aab7a), sha256 72cd1ecfbe81460e, kit check fresh 14/14 (reproduces 66.6%, priced 2 rows, run_record PASS). Stage checked at submit. Blind r1 cutoff 2026-12-02T23:23:22Z.
